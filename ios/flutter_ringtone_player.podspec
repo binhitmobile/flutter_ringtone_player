@@ -12,10 +12,10 @@ A simple ringtone player plugin.
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'InWay.pro' => 'info@inway.pro' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  s.source_files = 'flutter_ringtone_player/Sources/flutter_ringtone_player/**/*.{h,m}'
+  s.public_header_files = 'flutter_ringtone_player/Sources/flutter_ringtone_player/include/**/*.h'
   s.dependency 'Flutter'
 
-  s.ios.deployment_target = '8.0'
+  s.ios.deployment_target = '13.0'
 end
 

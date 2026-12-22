@@ -1,3 +1,9 @@
+## 5.0.0
+
+* iOS: add Swift Package Manager support, deployment target 13.0.
+* Android: drop the plugin's own AGP classpath, compileSdk 35, Java 17, minSdk 23.
+* Require Flutter 3.44 or newer.
+
 ## 5.0.0-dev.1
 
 - **BREAKING CHANGE** [#77](https://github.com/inway/flutter_ringtone_player/pull/77): fix of deprecated API usage by @rockerer
